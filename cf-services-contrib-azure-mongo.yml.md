@@ -1,5 +1,4 @@
-\---
-
+`---
 name: cf-services-contrib
 director_uuid: aca113dd-8b6b-476d-8eb4-69f5a6dbeea1   # CHANGE
 
@@ -120,6 +119,4 @@ properties:
     supported_versions: ["2.2"]
     default_version: "2.2"
     max_tmp: 900
-    m_actions: ["restart"] # ADD restarts crashed mongodb_node nodes
-
-
+    m_actions: ["restart"] # ADD restarts crashed mongodb_node nodes`
