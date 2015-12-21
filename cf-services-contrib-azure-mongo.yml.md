@@ -55,7 +55,7 @@ jobs:
     properties:
       # Service credentials
       uaa_client_id: "cf"
-      uaa_endpoint: http://uaa.cf.protact.me # CHANGE
+      uaa_endpoint: http://uaa.cf.yourdomain.com # CHANGE
       uaa_client_auth_credentials:
         username: admin
         password: c1oudc0w
@@ -78,7 +78,7 @@ properties:
     management: default
 
   cc:
-    srv_api_uri: http://api.cf.protact.me #CHANGE
+    srv_api_uri: http://api.cf.yourdomain.com #CHANGE
 
   nats: #CHANGE to what you have in cf deployment manifest
     address: 10.0.16.4
